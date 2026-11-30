@@ -1,5 +1,9 @@
 # Audio8 ASR Server
 
+[![GitHub](https://img.shields.io/badge/GitHub-Wereling1992%2Faudio8--asr--server-blue?logo=github)](https://github.com/Wereling1992/audio8-asr-server)
+[![Docker Pulls](https://img.shields.io/docker/pulls/wereling1992/audio8-asr-server)](https://hub.docker.com/r/wereling1992/audio8-asr-server)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
 Lightweight **CPU-only** Automatic Speech Recognition service powered by [Audio8-ASR-0.1B](https://huggingface.co/Edge0/Audio8-ASR-0.1B).
 
 Built with FastAPI + ONNX Runtime. Drop-in friendly for apps that expect an OpenAI-style transcription API.
